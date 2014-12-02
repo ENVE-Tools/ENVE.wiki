@@ -10,7 +10,7 @@ The module performance was tested on two platforms
 
 The performance of the script depends on the available memory and number of cores used. on iMac machine 30 samples( 431 Normal Normal pairs) were processed in around 10 hrs. The performance on the multiple core high RAM machine it was less than couple of hours. 
 
-Hard Disk Space : The module needs around 200 MB of Hard Disk space
+Hard Disk Space : The module needs around 30 MB of Hard Disk space
 
 ## Software Architecture
 
@@ -18,9 +18,9 @@ The script was developed on the R platform with version 3.1, and it is assumed t
 
 ## Software Requirements
  * **R** : Free software environment for statistical computing and graphics. It compiles and runs on a wide variety of UNIX platforms. It can be downloaded from the [[LINK]](http://www.r-project.org/)
-        preferred Version : >= 3.1 
+        <br> preferred Version : >= 3.1 
  * [**Bedtools**](http://bedtools.readthedocs.org/en/latest/) : It is a set of tools which can be used for intersect, merge, count, complement, and shuffle genomic intervals from multiple files in widely-used genomic file formats such as BAM, BED, GFF/GTF, VCF.
-        preferred Version : >= V.2.22.0
+        <br> preferred Version : >= V.2.22.0
 
     The following commands will install bedtools in a local directory on an UNIX or OS X machine. Note that the “<version>” refers to the latest posted version number on 
 
