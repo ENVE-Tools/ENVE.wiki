@@ -22,10 +22,10 @@ The script was developed on the R platform with version 3.1, and it is assumed t
 
     The following commands will install bedtools in a local directory on an UNIX or OS X machine. Note that the “<version>” refers to the latest posted version number on 
 
-    $ curl http://bedtools.googlecode.com/files/BEDTools.<version>.tar.gz > BEDTools.tar.gz
-    $ tar -zxvf BEDTools.tar.gz
-    $ cd BEDTools-<version>
-    $ make
+    * $ curl http://bedtools.googlecode.com/files/BEDTools.<version>.tar.gz > BEDTools.tar.gz
+    * $ tar -zxvf BEDTools.tar.gz
+    * $ cd BEDTools-<version>
+    * $ make
 
 
  
