@@ -1,0 +1,1 @@
+All the queries and suggestions can be sent to us on sxs1528@case.edu
