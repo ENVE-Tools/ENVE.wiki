@@ -17,7 +17,7 @@ Hard Disk Space : The module needs around 30 MB of Hard Disk space
 The script was developed on the R platform with version 3.1, and it is assumed that the user also use the same for running the script. 
 
 ## Software Requirements
- * **R** : Free software environment for statistical computing and graphics. It compiles and runs on a wide variety of UNIX platforms. It can be downloaded from the [LINK](http://www.r-project.org/)
+ * [**R**](http://www.r-project.org/) : Free software environment for statistical computing and graphics. It compiles and runs on a wide variety of UNIX platforms.
         <br> preferred Version : >= 3.1 
  * [**Bedtools**](http://bedtools.readthedocs.org/en/latest/) : It is a set of tools which can be used for intersect, merge, count, complement, and shuffle genomic intervals from multiple files in widely-used genomic file formats such as BAM, BED, GFF/GTF, VCF.
         <br> preferred Version : >= V.2.22.0
