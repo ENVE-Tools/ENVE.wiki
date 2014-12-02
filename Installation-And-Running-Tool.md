@@ -6,7 +6,7 @@
 
 * To Run the ENVE Module 
 
-$ cd <directory/to/ENVE><br>
+$ cd _directory/to/ENVE_ <br>
 $ R CMD BATCH ENVE.R
 
 The results file be stored in analysis folder with the analysis name with timestamp. all the required and intermediate files can be found in temp folder.
