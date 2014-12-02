@@ -4,6 +4,5 @@ This page describes the steps required to setup the ENVE module on the local mac
 ## Table of Contents
 * System Requirements
 * Software Configuration
-* Downloads
-* Setting up the ENVE on local machine
+* Installation and Running the tool
 
