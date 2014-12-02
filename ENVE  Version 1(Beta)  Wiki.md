@@ -21,4 +21,5 @@ This page describes the steps required to setup the ENVE module on the local mac
 ## Table of Contents
 * [System Requirements](https://github.com/sxs1528/ENVE-1.0-Beta/wiki/System-Requirements)
 * [Installation And Running Tool](https://github.com/sxs1528/ENVE-1.0-Beta/wiki/Installation-And-Running-Tool)
-
+* [Contact Us](https://github.com/sxs1528/ENVE-1.0-Beta/wiki/Contact-Us)
+* [Authors](https://github.com/sxs1528/ENVE-1.0-Beta/wiki/Authors-&-Developers)
