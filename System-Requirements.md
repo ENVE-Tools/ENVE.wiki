@@ -27,5 +27,7 @@ The script was developed on the R platform with version 3.1, and it is assumed t
     * $ cd BEDTools-<version>
     * $ make
 
+For more information : http://bedtools.readthedocs.org/en/latest/content/installation.html
+
 
  
