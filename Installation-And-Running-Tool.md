@@ -1,0 +1,10 @@
+* Download the ENVE-1.0 repository
+* In subdirectory scripts one need to edit two files
+     * ENVE_CONF.txt : this file contains a field which points to the intersectBed tool present in the bedtools/bin/intersectBed, and needed to be updated.
+     * ENVE_RUN_CONF.TXT : This file consist of information required for running the batch. Paths to the Normal Normal Paired data (*.out.called) files needed to be provided, The text file also asks user if one is running Whole exome data and If wants to run both Normal-Normal ENVE module and Tumor-Normal module together.  
+
+
+* To Run the ENVE Module 
+
+$ cd directory/to/ENVE
+$ R CMD BATCH ENVE.R
