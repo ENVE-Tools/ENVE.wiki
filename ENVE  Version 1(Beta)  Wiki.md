@@ -4,6 +4,12 @@ ENVE is a tool which first models inherent noise in WES data using non-tumor dip
 ##
 In this guide we provide easy to follow instructions for installing the ENVE module and running the results from prENVE. which usually takes the Bam files and do pair wise comparison to find the log ratios in the form of *.out.called files. 
 <br><br>
+
+ The pipeline is explained in the following block diagram 
+
+![](https://github.com/sxs1528/ENVE-1.0-Beta/blob/master/support_files/ENVE%20PIPELINE.png)
+
+
 The key features of ENVE include <br>
       * Empirical quantification inherent noise in WES data using random normal-normal combinations of diploid samples.<br>
       * Use of three independent measures to differentiate between segmental LogRatio variations associated with inherent noise versus germline CNVs within these normal-normal comparisons.<br>
