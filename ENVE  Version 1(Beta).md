@@ -7,6 +7,5 @@ In this guide we provide easy to follow instructions for installing the ENVE mod
 This page describes the steps required to setup the ENVE module on the local machine. The script had been written for the UNIX environment. For further documentation or technical support while installing or using the package, kindly mail to sxs1528@case.edu
 
 ## Table of Contents
-* 
-* Software Configuration
-* Installation and Running the tool
+* [System Requirements](https://github.com/sxs1528/ENVE-1.0-Beta/wiki/System-Requirements)
+* [Installation And Running Tool](https://github.com/sxs1528/ENVE-1.0-Beta/wiki/Installation-And-Running-Tool)
