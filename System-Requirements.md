@@ -23,6 +23,10 @@ The script was developed on the R platform with version 3.1, and it is assumed t
 
 ### prENVE
 
+If one is using prENVE tool to get GC corrected log ratio. One needs to have two external software packages 
+
+1. [**VarScan**](http://varscan.sourceforge.net/)
+2. [**SAMtools**](http://samtools.sourceforge.net/)
 
 
 ### ENVE
