@@ -1,14 +1,14 @@
 * Download the ENVE-1.0 repository
 
-## prENVE
+## preENVE
 * In the subdirectory scripts one need to edit two files 
       * Settings.txt :  This text file have pointers to the required external software and environment packages. 
       * preENVE_PROJ_Config : This text file have pointers for input folders. and sample sheet. 
 
 * To Run the prENVE Module 
 
-$ cd _directory/to/prENVE_ <br>
-$ R CMD BATCH prENVE.R
+$ cd _directory/to/preENVE_ <br>
+$ R CMD BATCH preENVE.R
 
 ## ENVE
 * In subdirectory scripts one need to edit two files
