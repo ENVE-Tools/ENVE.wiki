@@ -21,9 +21,9 @@ The script was developed on the R platform with version 3.1, and it is assumed t
  * [**R**](http://www.r-project.org/) : Free software environment for statistical computing and graphics. It compiles and runs on a wide variety of UNIX platforms.
 <br> preferred Version : >= 3.1 
 
-### prENVE
+### preENVE
 
-If one is using prENVE tool to get GC corrected log ratio. One needs to have two external software packages 
+If one is using preENVE tool to get GC corrected log ratio. One needs to have two external software packages 
 
 1. [**VarScan**](http://varscan.sourceforge.net/) : (Version 2.3.6 or Up) 
 2. [**SAMtools**](http://samtools.sourceforge.net/)
