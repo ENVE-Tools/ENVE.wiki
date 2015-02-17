@@ -7,6 +7,7 @@
     * VarScan : Directory where Varscan is installed
     * JAVA_HOME : Directory where Java is installed ( /usr/lib/jvm/jre<version>/bin)
     * hg19_karyo : pointer to the reference fasta file. 
+
 Options( Where TRUE OR FALSE is Required)  : 
     * Debug : shows all the table in output
     * BASH : for creating Bash scripts for all individual steps( preferable for smaller batches) 
