@@ -36,7 +36,8 @@ $ R CMD BATCH preENVE.R
         * NormNorm : Option for running the Normal module which develops the model for the ENVE. 
         * TumNorm : Option for running the Module which compares the Tumor Data against the Matched Normal module. 
         * Whole_Exome : If you are running Whole exome samples.
-        Information Required : 
+        
+Information Required : 
         * Input_NormOutcalled_files : pointer to the directory containing the GC corrected adjusted log ratio files for Normal Normal pairs. 
         * Input_TumNorm_Outcalled_files : pointer to the directory containing the GC corrected adjusted log ratio files for Tumor Matched-Normal pairs.
         * Input_NormNorm_Files_Info, Input_TumNorm_Files_Info : File consist of Sample IDs in pair and the gender information. which provides the ENVE module with the required information.( Follow the sample Input_NormNorm_Files_info file for the format).
