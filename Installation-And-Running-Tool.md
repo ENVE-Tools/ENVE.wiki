@@ -22,7 +22,7 @@ preENVE_PROJ_Config : This text file have pointers for input folders. and sample
    * Number_of_samp : Number of Norm Samples to include for EVD calculation
 
 
-* To Run the prENVE Module 
+To Run the prENVE Module 
 
 $ cd _directory/to/preENVE_ <br>
 $ R CMD BATCH preENVE.R
