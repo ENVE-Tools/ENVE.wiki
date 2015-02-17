@@ -30,8 +30,17 @@ $ R CMD BATCH preENVE.R
 ## ENVE
 * In subdirectory scripts one need to edit two files
      * Settings.txt : this file contains a field which points to the intersectBed tool present in the bedtools/bin/intersectBed, and needed to be updated.
-     * ENVE_RUN_CONF.TXT : This file consist of information required for running the batch. Paths to the Normal Normal Paired data (*.GC_CORR_ADJ_LOGRATIO) files needed to be provided, The text file also asks user if one is running Whole exome data and If wants to run both Normal-Normal ENVE module and Tumor-Normal module together.  
-
+ 
+     * ENVE_RUN_CONF.TXT : This file consist of information required for running the ENVE module successfully.
+        Options : 
+        * NormNorm : Option for running the Normal module which develops the model for the ENVE. 
+        * TumNorm : Option for running the Module which compares the Tumor Data against the Matched Normal module. 
+        * Whole_Exome : If you are running Whole exome samples.
+        Information Required : 
+        * Input_NormOutcalled_files : pointer to the directory containing the GC corrected adjusted log ratio files for Normal Normal pairs. 
+        * Input_TumNorm_Outcalled_files : pointer to the directory containing the GC corrected adjusted log ratio files for Tumor Matched-Normal pairs.
+        * Input_NormNorm_Files_Info, Input_TumNorm_Files_Info : File consist of Sample IDs in pair and the gender information. which provides the ENVE module with the required information.( Follow the sample Input_NormNorm_Files_info file for the format).
+   
 
 
 
