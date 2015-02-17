@@ -43,7 +43,8 @@ Information Required :
  * Input_TumNorm_Outcalled_files : pointer to the directory containing the GC corrected adjusted log ratio files for Tumor Matched-Normal pairs.
  * Input_NormNorm_Files_Info, Input_TumNorm_Files_Info : File consist of Sample IDs in pair and the gender information. which provides the ENVE module with the required information.( Follow the sample Input_NormNorm_Files_info file for the format).
    
-* To Run the ENVE Module 
+
+To Run the ENVE Module 
 
 $ cd _directory/to/ENVE_ <br>
 $ R CMD BATCH ENVE.R
