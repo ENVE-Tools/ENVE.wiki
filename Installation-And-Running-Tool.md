@@ -1,8 +1,8 @@
 * Download the ENVE-1.0 repository
 
 ## preENVE
-* In the subdirectory scripts one need to edit two files 
- * Settings.txt :  This text file have pointers to the required external software and environment packages.   Information required : 
+* In the subdirectory Run_Conf_Files one need to edit preENVE_PROJ_Config.txt 
+ * This text file have pointers to the required external software and environment packages.   Information required : 
     * samTools : Directory where the SamTools is installed. 
     * VarScan : Directory where Varscan is installed
     * JAVA_HOME : Directory where Java is installed ( /usr/lib/jvm/jre<version>/bin)
