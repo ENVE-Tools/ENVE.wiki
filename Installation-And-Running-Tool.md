@@ -23,9 +23,9 @@ Options( Where TRUE OR FALSE is Required) :
 To Run the prENVE Module 
 
 $ cd _directory/to/preENVE_ <br>
-$ R CMD BATCH preENVE.R [-R] [location to preENVE_PROJ_Config.txt]<br>
+$ RScript preENVE.R [-R] [location to preENVE_PROJ_Config.txt]<br>
 for help : <br>
-$ R CMD BATCH preENVE.R [-H]
+$ RScript preENVE.R [-H]
 
 ## ENVE
 * In subdirectory Run_Conf_Files one need ENVE_RUN_CONF.txt
@@ -43,8 +43,8 @@ $ R CMD BATCH preENVE.R [-H]
 To Run the ENVE Module 
 
 $ cd _directory/to/ENVE_ <br>
-$ R CMD BATCH ENVE.R [-R] [ENVE_RUN_CONF.txt] <br>
+$ Rscript ENVE.R [-R] [ENVE_RUN_CONF.txt] <br>
 for help : <br>
-$ R CMD BATCH ENVE.R [-H] <br>
+$ RScript ENVE.R [-H] <br>
 
 The results file be stored in analysis folder with the analysis name with timestamp. all the required and intermediate files can be found in temp folder.
