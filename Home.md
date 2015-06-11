@@ -1,1 +1,1 @@
-Welcome to the ENVE-1.0-Beta wiki!
+Welcome to the ENVE-1.0.0-Beta wiki!
